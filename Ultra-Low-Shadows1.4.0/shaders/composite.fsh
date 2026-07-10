@@ -2,8 +2,8 @@
 
 #define SHADOW_SAMPLES 1        // [0 1]
 #define SHADOW_DARKNESS 0.60    // [0.30 0.45 0.60 0.75 0.90]
-#define VIBRANCY 1.30           // [1.00 1.15 1.30 1.45]
-#define VIGNETTE_INTENSITY 0.45  // [0.00 0.25 0.45 0.65]
+#define VIBRANCY 1.45           // [1.00 1.15 1.30 1.45 1.65]
+#define VIGNETTE_INTENSITY 0.45  // [0.00 0.25 0.45 0.65 0.85 1.00]
 
 uniform sampler2D gcolor;
 uniform sampler2D depthtex0;

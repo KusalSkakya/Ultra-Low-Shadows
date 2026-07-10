@@ -52,7 +52,7 @@ void main() {
     }
     
     // Smooth Out the Shadows
-    float adjustedSkyLight = skyLight * mix(0.35, 1.0, dayFactor);
+    float adjustedSkyLight = skyLight * mix(0.30, 1.0, dayFactor);
     float lightMapBrightness = max(torchLight, adjustedSkyLight);
     
     float shadow = pow(lightMapBrightness, 1.2) + ambientFloor;
